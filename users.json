@@ -1,0 +1,20 @@
+{
+    "caca": {
+        "username": "caca",
+        "password_md5": "d2104a400c7f629a197f33bb33fe80c0",
+        "password_sha256": "26429a356b1d25b7d57c0f9a6d5fed8a290cb42374185887dcd2874548df0779",
+        "registered_at": "2026-05-30 20:40:03"
+    },
+    "queen": {
+        "username": "queen",
+        "password_md5": "202cb962ac59075b964b07152d234b70",
+        "password_sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "registered_at": "2026-05-31 00:13:44"
+    },
+    "Divia": {
+        "username": "Divia",
+        "password_md5": "7e6fcaa2264828b6d815729bee070705",
+        "password_sha256": "c3307cde3a667049595e4ebc2599a56914d9fca36517a8da39d7519f1793f67d",
+        "registered_at": "2026-05-31 15:09:41"
+    }
+}
